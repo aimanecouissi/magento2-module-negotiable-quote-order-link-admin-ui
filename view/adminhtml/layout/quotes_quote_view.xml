@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Aimane Couissi - https://aimanecouissi.com
+ * Copyright © Aimane Couissi 2026–present. All rights reserved.
+ * Licensed under the MIT License. See LICENSE for details.
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="admin-1column"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="negotiable.quote.info.additional.container">
+            <block class="AimaneCouissi\NegotiableQuoteOrderLinkAdminUi\Block\Adminhtml\Quote\View\Order"
+                   name="quote.order.reference"
+                   template="AimaneCouissi_NegotiableQuoteOrderLinkAdminUi::quote/view/order.phtml"/>
+        </referenceBlock>
+    </body>
+</page>

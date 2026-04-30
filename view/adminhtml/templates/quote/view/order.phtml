@@ -1,0 +1,26 @@
+<?php
+/**
+ * Aimane Couissi - https://aimanecouissi.com
+ * Copyright © Aimane Couissi 2026–present. All rights reserved.
+ * Licensed under the MIT License. See LICENSE for details.
+ */
+
+declare(strict_types=1);
+
+use AimaneCouissi\NegotiableQuoteOrderLinkAdminUi\Block\Adminhtml\Quote\View\Order;
+use Magento\Framework\Escaper;
+
+/** @var Order $block */
+/** @var Escaper $escaper */
+
+$currentOrder = $block->resolveRelatedOrder();
+?>
+<?php if ($currentOrder): ?>
+    <tr>
+        <th><?= $escaper->escapeHtml(__('Order ID')) ?></th>
+        <td>
+            <a href="<?= $escaper->escapeUrl($block->getUrl('sales/order/view', ['order_id' => $currentOrder->getEntityId()])) ?>"
+               target="_blank">#<?= $escaper->escapeHtml($currentOrder->getIncrementId()) ?></a>
+        </td>
+    </tr>
+<?php endif; ?>
